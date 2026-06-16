@@ -1,0 +1,177 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#dbeafe,#bfdbfe,#eff6ff);
+    padding:30px;
+}
+
+/* Main Card */
+
+.main-container{
+    width:400px;
+    background:#ededf0;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 15px 40px rgba(0,0,0,0.15);
+    transition:0.4s ease;
+}
+
+.main-container:hover{
+    transform:translateY(-8px);
+}
+
+/* Image Section */
+
+.image-box{
+    background:rgb(47, 17, 240);
+    padding:12px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.image-box img{
+    width:100%;
+    max-height:220px;
+    object-fit:cover;
+    border-radius:18px;
+    border:4px solid #ffffff;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Content Section */
+
+.content-box{
+    padding:30px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+}
+
+.content-box h1{
+    color:#1e293b;
+    margin-bottom:15px;
+    font-size:2rem;
+}
+
+.description{
+    color:#64748b;
+    line-height:1.7;
+    margin-bottom:25px;
+    font-size:15px;
+}
+
+/* Plan Box */
+
+.plan-box{
+    width:100%;
+    background:#eff6ff;
+    border:2px solid #dbeafe;
+    border-radius:15px;
+    padding:15px 20px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:25px;
+}
+
+.music-icon{
+    width:50px;
+    height:50px;
+    background:#60a5fa;
+    color:white;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:24px;
+    flex-shrink:0;
+    box-shadow:0 5px 15px rgba(96,165,250,0.4);
+}
+
+.plan-details{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+}
+
+.plan-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    width:100%;
+}
+
+.plan-header h3{
+    color:#1e293b;
+    font-size:18px;
+    margin:0;
+}
+
+.plan-details p{
+    color:#475569;
+    font-size:14px;
+    margin-top:4px;
+    margin-left:-3px;
+    text-align:left;
+}
+
+.change-link{
+    color:#2563eb;
+    text-decoration:none;
+    font-weight:600;
+    font-size:14px;
+}
+
+.change-link:hover{
+    text-decoration:underline;
+}
+
+/* Payment Button */
+
+.mytestbtn{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:14px;
+    background:linear-gradient(135deg,#2563eb,#4f46e5);
+    color:white;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s ease;
+    box-shadow:0 8px 20px rgba(37,99,235,0.35);
+}
+
+.mytestbtn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 12px 25px rgba(37,99,235,0.45);
+}
+
+.mytestbtn:active{
+    transform:scale(0.98);
+}
+
+/* Cancel Order */
+
+.cancel-order{
+    margin-top:20px;
+    color:#64748b;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.cancel-order:hover{
+    color:#1e293b;
+}
